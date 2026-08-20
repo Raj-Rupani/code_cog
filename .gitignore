@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+data/raw/*
+data/vector_store/*
+!data/raw/.gitkeep
+!data/vector_store/.gitkeep

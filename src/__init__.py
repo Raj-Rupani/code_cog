@@ -1,0 +1,1 @@
+"""Assessment application source package."""

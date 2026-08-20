@@ -1,0 +1,1 @@
+"""MCP stretch-goal implementation."""
